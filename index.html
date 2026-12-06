@@ -1,0 +1,1095 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Mojiba Asé — Welcome In</title>
+<script>if('scrollRestoration' in history){history.scrollRestoration='manual';}window.scrollTo(0,0);</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Outfit:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light dark;
+  --green:#177245; --green-deep:#0f4d2e; --gold:#b8860b; --gold-bright:#e9b83a; --red:#c1272d;
+  --bg:#fffaf0; --bg2:#f7ecd2; --card:#ffffff; --ink:#1c1608; --muted:#6b5d3a; --line:#e3d5ae; --gold-soft:#f5d67a;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#12100a; --bg2:#1a160d; --card:#1e1a12; --ink:#f5ecd2; --muted:#c9b98a; --line:#3a311c; --gold:#e9b83a; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Outfit",system-ui,sans-serif;font-size:18px;line-height:1.65}
+a{color:var(--green-deep)}
+@media (prefers-color-scheme: dark){ a{color:var(--gold-bright)} }
+img{max-width:100%;display:block}
+button, a.btn{min-height:44px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.topbar{height:8px;display:flex}
+.topbar i{flex:1}.topbar .b1{background:var(--green)}.topbar .b2{background:var(--gold-bright)}.topbar .b3{background:var(--red)}.topbar .b4{background:#111}
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+nav .wrap{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+nav a{font-size:15px;font-weight:600;text-decoration:none;padding:8px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:36px;display:inline-flex;align-items:center}
+nav a:hover{border-color:var(--gold)}
+nav a.active,nav a[aria-current="true"]{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 0 0 2px rgba(23,114,69,.25)}
+nav a{transition:background .25s ease,border-color .25s ease,color .25s ease}
+main section[id]{scroll-margin-top:76px}
+.hero{padding:28px 0 8px}
+.hero img{width:100%;height:68vh;min-height:420px;max-height:640px;object-fit:cover;object-position:center 62%;border-radius:18px}
+@media(max-width:600px){.hero img{height:52vh;min-height:340px;object-position:top center}}
+h1,h2,h3{font-family:"Fraunces",serif;line-height:1.05;margin:.4em 0 .3em}
+h1{font-size:clamp(44px,9vw,68px);font-weight:800}
+h2{font-size:clamp(32px,6vw,44px);font-weight:800;border-top:3px solid var(--gold-bright);padding-top:28px;margin-top:48px}
+h3{font-size:24px}
+.kick{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.lede{font-size:21px;line-height:1.55}
+.muted{color:var(--muted);font-size:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:16px 0}
+.bigquote{font-family:"Fraunces",serif;font-size:24px;line-height:1.35;font-weight:600}
+.pillrow{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:15px;font-weight:600;background:var(--card)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold-bright);border-radius:0 0 12px 12px;padding:14px 8px;text-align:center}
+.stat b{display:block;font-family:"Fraunces",serif;font-size:28px}
+.stat span{font-size:14px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+@media(max-width:560px){.grid2,.stats{grid-template-columns:1fr}}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.tile b{display:block;font-size:18px;margin-bottom:4px}
+.tile p{margin:0;font-size:16px;color:var(--muted)}
+figure{margin:20px 0}
+figure img{border-radius:14px;width:100%}
+figcaption{font-size:15px;color:var(--muted);padding-top:6px}
+.book{display:flex;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.book:last-child{border-bottom:0}
+.spine{flex:0 0 46px;border-radius:6px 10px 10px 6px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:20px}
+.flag{display:inline-block;font-size:13px;font-weight:700;border:1.5px dashed var(--gold);border-radius:8px;padding:3px 8px;margin-top:6px}
+.price{font-weight:700;color:var(--gold)}
+.vid{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;text-decoration:none;color:var(--ink)}
+.vid .play{flex:0 0 48px;width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px}
+.vid b{display:block;font-size:18px;line-height:1.25}
+.vid span{font-size:15px;color:var(--muted)}
+video{width:100%;border-radius:12px;background:#000}
+.podcast-room{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:16px 0}
+.video-panels{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0 4px}
+.video-panel{border:1.5px dashed var(--gold);border-radius:12px;background:var(--bg2);padding:14px;text-align:center}
+.video-screen{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.video-screen .play{width:52px;height:52px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
+.video-panel b{display:block;font-size:17px}
+.video-panel span{font-size:15px;color:var(--muted)}
+.drumrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+@media(max-width:560px){.drumrow{grid-template-columns:1fr}}
+.drum{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.drum .d{font-size:36px}
+.candles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+@media(max-width:560px){.candles{grid-template-columns:1fr}}
+.candle{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center;cursor:pointer;color:var(--ink);font-family:inherit}
+.candle .flame{font-size:34px;display:block;filter:grayscale(1);opacity:.45;transition:filter .3s ease,opacity .3s ease}
+.candle b{display:block;font-size:17px;margin-top:4px}
+.candle small{font-size:14px;color:var(--muted)}
+.candle.lit{border-color:var(--gold)}
+.candle.lit .flame{filter:none;opacity:1}
+.candle-fact{min-height:1.6em;font-size:17px}
+footer{margin-top:60px;padding:28px 0 40px;border-top:1px solid var(--line);background:var(--bg2)}
+ul.clean{padding-left:20px} ul.clean li{margin:6px 0}
+.sitelist{list-style:none;margin:14px 0 4px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:560px){.sitelist{grid-template-columns:1fr}}
+.sitelist li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px;line-height:1.4;display:flex;gap:10px;align-items:baseline}
+.sitelist .n{flex:0 0 auto;font-family:"Fraunces",serif;font-weight:800;color:var(--gold);font-size:15px;min-width:22px;text-align:right}
+.sitelist a{font-weight:600;text-decoration:none}
+.sitelist a:hover{text-decoration:underline}
+.sitelist .nolink{color:var(--muted)}
+
+/* ===== WELCOME (top section of the page itself — the rooms sit right below it) ===== */
+.splash{position:relative; background:#070503; color:#fff6df; font-size:18px; line-height:1.55}
+.splash-inner{max-width:560px; margin:0 auto; display:flex; flex-direction:column; background:linear-gradient(180deg,#14100a,#0d0a05 40%)}
+.roomchips{display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 4px}
+.roomchips a{font-size:15px; font-weight:700; text-decoration:none; padding:9px 13px; border-radius:999px; border:1px solid rgba(233,184,58,.5); background:rgba(255,246,223,.06); color:#fff6df; min-height:44px; display:inline-flex; align-items:center}
+.roomchips a:hover{border-color:#e9b83a; background:rgba(233,184,58,.16)}
+.copyline{text-align:center; font-weight:700; font-size:16px; margin-top:22px; padding-top:18px; border-top:1px solid var(--line)}
+.splash .banner{display:flex; height:16px}
+.splash .banner i{flex:1}
+.splash .banner .b1{background:#177245}.splash .banner .b2{background:#e9b83a}.splash .banner .b3{background:#c1272d}.splash .banner .b4{background:#111}
+.splash .hero{position:relative; flex:0 0 auto; padding:0}
+.splash .hero img{width:100%; height:52dvh; min-height:340px; object-fit:cover; object-position:top center; display:block; border-radius:0}
+.splash .hero .shade{position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 35%, rgba(5,10,5,.94))}
+.splash .hero .cap{position:absolute; left:20px; right:20px; bottom:16px}
+.splash .hero h1{font-family:"Bricolage Grotesque",sans-serif; font-size:56px; font-weight:800; margin:0; color:#fff6df; text-shadow:0 4px 30px rgba(0,0,0,.7)}
+.splashbody{padding:20px 22px 34px}
+.splash .kick{font-size:14px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#e9b83a}
+.splash .lede{font-size:20px; line-height:1.5}
+.splash .card{background:rgba(255,246,223,.045); border:1px solid rgba(233,184,58,.35); border-radius:16px; padding:18px; margin:16px 0; color:#fff6df}
+.splash .card p{margin:8px 0}
+.splash .bigquote{font-family:"Bricolage Grotesque",sans-serif; font-weight:600; font-size:21px; line-height:1.35}
+.splash .muted{color:#cbbd93; font-size:16px}
+.splash a{color:#f5d67a}
+.kstime{font-family:"Bricolage Grotesque",sans-serif; font-size:19px; color:#f5d67a}
+.enterbtn{display:block; width:100%; padding:19px; margin:18px 0 6px; background:#e9b83a; color:#241a02; border:0; border-radius:16px; font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:24px; box-shadow:0 10px 30px rgba(0,0,0,.55); cursor:pointer; min-height:48px}
+.enterbtn:active{transform:scale(.98)}
+.musicBtn{display:block;width:100%;padding:12px;margin:8px 0 2px;background:transparent;color:#f5d67a;border:1.5px solid rgba(233,184,58,.6);border-radius:999px;font-family:"Outfit",sans-serif;font-weight:700;font-size:16px;cursor:pointer;min-height:44px}
+.musicBtn.off{color:#bfae7e;border-color:rgba(191,174,126,.45)}
+.musicBtn:disabled{opacity:.55;cursor:default}
+nav .musicBtn{width:auto;margin:0;padding:8px 12px;font-size:15px;background:var(--green);color:#fff;border-color:var(--green)}
+nav .musicBtn.off{background:var(--card);color:var(--ink);border-color:var(--line)}
+.splashnote{font-size:15.5px; color:#bfae7e}
+.scrollhint{font-size:16px; color:var(--muted); margin:14px 0 0}
+#prayerPanel{padding:16px}
+#prayerVideo{width:100%; aspect-ratio:16/9; height:auto; object-fit:cover; display:block; background:#000}
+@media (prefers-reduced-motion: reduce){ .splash{transition:none} }
+</style>
+</head>
+<body>
+
+<!-- ============ WELCOME — top of the page; every room is right below ============ -->
+<div class="splash" id="splash" aria-label="Welcome to Mojiba Asé's site — all her rooms are below">
+  <div class="splash-inner">
+    <div class="banner" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i></div>
+    <div class="hero">
+      <img src="assets/pics/mango.jpg" alt="Mojiba Ase in a magenta dress standing before a mango tree in Jamaica — photographed by her daughter Destinee Condison" />
+      <div class="shade"></div>
+      <div class="cap">
+        <div class="kick">Welcome in</div>
+        <h1>Mojiba<br>Asé</h1>
+      </div>
+    </div>
+    <div class="splashbody">
+      <p class="lede">Dub poet · Singer · Author · Healer · Daughter of Count Ossie. One woman's whole world — her identity, her music, her books, her healing, her shop, and her father's shrine.</p>
+      <p class="kstime">Kingston, Jamaica — <span class="ks-time">…</span><span class="ks-sep"> · </span><span class="ks-temp">temperature loading…</span></p>
+      <div class="card">
+        <div class="kick">Maggi, at reception</div>
+        <p>“Welcome in, welcome in. I'm Maggi — reception and counsel in this house. The lady of this site is <b>Mojiba Ase</b>, Count Ossie Pickney, daughter of the great drummer of Wareika Hill. No elevators here, no doors to wait for — just one long, gentle scroll through her whole world, and I'll keep the music playing soft behind you while you wander. Tap enter, and come in.”</p>
+      </div>
+      <div class="card">
+        <div class="kick">Over the door</div>
+        <p class="bigquote">“I AM MY RELIGION. LOVE, RADIANCE, WISDOM, CONFIDENCE, FAMILY — ESPECIALLY THE CHILDREN — and NATURE'S SPIRIT.”</p>
+        <p class="muted">— Her own words, from her about.me profile (© 2012).</p>
+        <p class="bigquote">M·O·J·I·B·A — <span style="color:var(--gold-soft)">M</span>irrors <span style="color:var(--gold-soft)">O</span>f <span style="color:var(--gold-soft)">J</span>ah, <span style="color:var(--gold-soft)">I</span>nfinite <span style="color:var(--gold-soft)">B</span>eauty <span style="color:var(--gold-soft)">A</span>scends.</p>
+      </div>
+      <p class="kick" style="margin-top:20px">Her rooms — all right below</p>
+      <div class="roomchips" aria-label="Jump straight to a room">
+        <a href="#identity">Identity</a><a href="#music">Music</a><a href="#voice">Word &amp; Voice</a><a href="#story">Story &amp; Books</a><a href="#gallery">Gallery</a><a href="#spiritual">Scorpio &amp; Destiny</a><a href="#wellness">Wellness</a><a href="#numbers">Numerology &amp; Ghana</a><a href="#shop">Shop</a><a href="#radio">Radio &amp; Film</a><a href="#play">Play</a><a href="#roots">Roots &amp; Shrine</a><a href="#connect">Connect</a><a href="#library">Library · 43 Sites</a>
+      </div>
+      <button class="enterbtn" id="enterBtn">Tap to enter — come in</button>
+      <button class="musicBtn" id="musicBtnSplash" type="button">Sound: on — tap to turn off</button>
+      <p class="splashnote">The whole site is on this one page, right below — and it drifts down slowly on its own, room by room. Tapping “enter” starts a soft music box playing behind the scroll — that's how the sound unlocks on a phone — and the Sound button right above, and up in the menu, turns it off at any time. Touch the page any time and it waits for you — leave it a minute and it drifts on by itself. Her real home on the web is <a href="https://mojibaasethemogul.com/" target="_blank" rel="noopener">mojibaasethemogul.com</a>.</p>
+      <div class="card" id="prayerPanel">
+        <div class="kick">Her prayer — watch the video</div>
+        <video id="prayerVideo" controls preload="auto" playsinline poster="assets/prayer-poster-wide.jpg" src="assets/prayer-bongo-man.mp4" style="margin-top:10px"></video>
+        <p class="muted">“Prayer” — track ten on <em>11:11 Reflekshon Of Count Ossie</em>: her voice lifted in prayer over her father's riddims, her photographs moving over the song. Sit with it a while, and when it ends, the house opens into the rooms below and drifts on through them. The same Prayer waits in the Music room below, and <a href="https://www.youtube.com/watch?v=hp4mR4eB9WE" target="_blank" rel="noopener">on YouTube</a>.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ THE WHOLE SITE — every room, one long scroll ============ -->
+<div class="topbar" id="lobby" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i></div>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a href="#identity" class="active" aria-current="true">Identity</a><a href="#music">Music</a><a href="#voice">Word &amp; Voice</a><a href="#story">Story &amp; Books</a><a href="#gallery">Gallery</a><a href="#spiritual">Scorpio &amp; Destiny</a><a href="#wellness">Wellness</a><a href="#numbers">Numerology &amp; Ghana</a><a href="#shop">Shop</a><a href="#radio">Radio &amp; Film</a><a href="#play">Play</a><a href="#roots">Roots &amp; Shrine</a><a href="#connect">Connect</a><a href="#library">Library · 43 Sites</a><button class="musicBtn" id="musicBtnNav" type="button">Sound: on — tap to turn off</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <img src="assets/pics/mango.jpg" alt="Mojiba Ase in a magenta dress standing before a mango tree in Jamaica — photographed by her daughter Destinee Condison" />
+    <p class="kick" style="margin-top:18px">Dub poet · Singer · Author · Healer · Daughter of Count Ossie</p>
+    <h1>Mojiba Asé</h1>
+    <p class="lede">One woman's whole world on one plain page — her identity, her music, her books, her healing, her shop, and her father's shrine. No elevators. Just scroll.</p>
+    <div class="card">
+      <p class="bigquote">“I AM MY RELIGION. LOVE, RADIANCE, WISDOM, CONFIDENCE, FAMILY — ESPECIALLY THE CHILDREN — and NATURE'S SPIRIT.”</p>
+      <p class="muted">— Her own words, from her about.me profile (© 2012).</p>
+      <p><strong>M·O·J·I·B·A</strong> — <strong>M</strong>irrors <strong>O</strong>f <strong>J</strong>ah, <strong>I</strong>nfinite <strong>B</strong>eauty <strong>A</strong>scends.</p>
+      <p class="muted">Kingston, Jamaica — <span class="ks-time">…</span><span class="ks-sep"> · </span><span class="ks-temp">temperature loading…</span></p>
+    </div>
+  </section>
+
+  <!-- 1 IDENTITY -->
+  <section id="identity">
+    <h2>1 · Who She Is</h2>
+    <figure><img src="assets/pics/signe.jpg" alt="Mojiba Ase smiling outdoors beside Signe, May 2026" /><figcaption>Mojiba in the world, May 2026.</figcaption></figure>
+    <p>Her names: <strong>Mojiba Ase</strong> (also Mojiba Asé) · <strong>Count Ossie Pickney</strong> — in Jamaican talk a <em>pickney</em> is a child: she is Count Ossie's daughter · <strong>Moji</strong> · <strong>Mojiba Ashanti</strong> · <strong>Moji'ba</strong> · <strong>Countess Mojiba Ase</strong> · <strong>Mojiba Williams</strong> (per a Denise Isis Miller Instagram post, Mar 10, 2026). On her one published book she appears as <strong>Mojiba Romanetti</strong> — an author name corroborated by Amazon only. <span class="flag">Romanetti — to be confirmed with her</span></p>
+    <p>Born in the <strong>fall of '72</strong>. <strong>Scorpio.</strong> Akan day-name <strong>Afua</strong> — Friday-born. She loves <strong>red and black</strong>, African art, Ghanaian languages, Akan day-names — and <strong>Anansi</strong>, the Akan trickster-spider.</p>
+    <div class="stats">
+      <div class="stat"><b>11/2</b><span>Life Path — master 11 over 2</span></div>
+      <div class="stat"><b>1</b><span>Attitude — the Director</span></div>
+      <div class="stat"><b>8</b><span>Psyche — Empowered Mind of Managers · House 8 too</span></div>
+    </div>
+    <div class="card"><p class="bigquote">“I live to KREATE and I KREATE to live.”</p><p>“THINK &amp; LET IT BE DONE UNTO THEE; FEEHEAL AND ALL SHALL MANIFEST UNTO THEE.”</p></div>
+    <p><strong>Her Phoenix Story:</strong> by age 10 she had lost both parents and was separated from her siblings, then death, depression and a painful divorce came — and she rose from it all. That rising is the engine of everything here. (Good Gas Mondays, Ep. 44, with Krystal Tomlinson, Aug 2, 2021.)</p>
+    <p>Her roles: dub poet and spoken-word artist · author · numerologist · write-and-heal therapist · event planner · host · actress · make-up artist · designer · model · cultural tour guide · spiritual motivator · mental-health educator, advocate, speaker and healer · <strong>Ambassador for Peace</strong>.</p>
+    <a class="vid" href="https://www.youtube.com/watch?v=buC4JxFn_kk" target="_blank" rel="noopener"><span class="play">▶</span><span><b>“Mojiba Ase — I AM” (2017)</b><span>YouTube · her in her own voice</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=O3BvnSCDUz0" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Kingston, Through Her Window</b><span>YouTube · the city her father drummed into history</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=Cvk92thImwQ" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Kingston Streets</b><span>YouTube · the ground this site stands on</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=zL117xuCJMI" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Kingston From The Window</b><span>YouTube · daylight over the city</span></span></a>
+  </section>
+
+  <!-- 2 MUSIC -->
+  <section id="music">
+    <h2>2 · All Her Music</h2>
+    <figure><img src="assets/pics/jablogz.jpg" alt="Mojiba Ase smiling, eyes closed, smelling a blue flower" /><figcaption>The singer at rest — flower first, then the song.</figcaption></figure>
+    <p class="lede">Her father's riddims, her voice over them.</p>
+    <h3>The Album — <em>11:11 Reflekshon Of Count Ossie</em></h3>
+    <p>Her debut: her voice over her father's riddims — her tribute to him in sound. Twelve tracks: <em>Give Thanks · Rockfort · What We Are Taught · I Am · Rubba Dub Love · One Perfect Love · Fear Murderer · Rastafari Know · Cyaan Work · Prayer · Let It Out · Life</em>. Producer Kris Kemist; executive producer Selecta Ras Nik; music by Count Ossie and Kris Kemist; backing vocals Amelia Harmony; trumpet Tribuman. <span class="flag">Year not settled: house records say 2017; Discogs lists 2018 (CDr, gatefold digipack, UK, Reality Shock Records) — both shown, neither settled.</span> It was listed at 16.99 EUR in the IRIE Records Jan 2018 catalogue — a catalogue listing, not a shop price.</p>
+    <h3>Genesis — Her Daughter</h3>
+    <p>Her daughter <strong>Genesis</strong> sings beside her. Verified: <strong>“Rastafari Know”</strong> — Mojiba Ase &amp; Cashima Steele feat. Genesis — track 8 on the <em>11:11</em> album, single cover released Mar 21, 2026. Grandfather's music, mother's words, daughter's voice: three generations in one song. <span class="flag">House record — Master Paul's word, Dec 5: Genesis sings and drums beside her mother. No web source confirms it yet, and Genesis's own music was not found — the song is presented, not a biography.</span></p>
+    <h3>The EP — <em>Black Rasta Woman</em> (partly verified)</h3>
+    <p>Online Radio Box lists “Black Rasta Woman – EP, 2017”: <em>Black Rasta Woman</em> (03:34) · <em>Love Divine</em> (03:58) · <em>Divine Dub</em> (04:01) · <em>Sweet Dub</em> (03:45). “Let It Out” is not on the EP — it's track 11 on the album. A Pandora artist page exists for her; there is no Discogs entry for the EP. <span class="flag">Gap: no video found for the EP. “Rasta Woman Dub” — no listing found anywhere.</span></p>
+<p><span class="flag">Unverified — Master Paul remembers her in videos for Tarrus Riley, Richie Spice, I Wayne, Stevie Face and Nature — no video, title or credit found yet; listed as his word only, awaiting a source.</span></p>
+    <h3>The Singles</h3>
+    <p><strong>Rubba Dub Love</strong> · <strong>Rastafari Know</strong> · <strong>The Inner Light</strong> (Inner Light Riddim) · <strong>Echoes in the Code</strong> · <strong>Tell I The Difference Between The Christian And The Rasta</strong> · <strong>I AM</strong> (2017) · <strong>One Perfect Love</strong>.</p>
+    <a class="vid" href="https://www.youtube.com/watch?v=ved3z-j5Xv8" target="_blank" rel="noopener"><span class="play">▶</span><span><b>11:11 — Full Album Stream</b><span>YouTube · nine tracks — her songs and her father's riddims</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=8PKQMcrEodk" target="_blank" rel="noopener"><span class="play">▶</span><span><b>“One Perfect Love” — Mojiba Ase</b><span>YouTube · track 6</span></span></a>
+    <div class="card"><p class="muted" style="margin:0 0 8px">A gift film for Mojiba — made for her in the AMA studio. Press play.</p><video controls preload="metadata" playsinline src="assets/gift-film.mp4"></video></div>
+    <h3>Her Prayer — Watch the Video</h3>
+    <p>“Prayer” is track ten on <em>11:11</em> — her voice lifted in prayer over her father's riddims. This is her own Prayer video: her photographs moving over the song. Press play, and sit with it a while.</p>
+    <div class="card"><p class="muted" style="margin:0 0 8px">“Prayer” — Mojiba Ase · from <em>11:11 Reflekshon Of Count Ossie</em> · 2 minutes 24 seconds.</p><video controls preload="metadata" playsinline poster="assets/prayer-poster.jpg" src="assets/prayer.mp4" style="max-width:480px;margin:0 auto"></video><p class="muted" style="margin:8px 0 0">The same Prayer on YouTube: <a href="https://www.youtube.com/watch?v=hp4mR4eB9WE" target="_blank" rel="noopener">watch it there</a>.</p></div>
+  </section>
+
+  <!-- 3 WORD & VOICE -->
+  <section id="voice">
+    <h2>3 · Word &amp; Voice</h2>
+    <p class="lede">Her father spoke through drums. She speaks through drums <em>and</em> words.</p>
+    <p>Dub poetry is her first language after the drum.</p>
+    <h3>Podcasts &amp; Interviews</h3>
+    <ul class="clean">
+      <li><strong>Good Gas Mondays, Ep. 44</strong> (Aug 2, 2021, 53:10, with Krystal Tomlinson) — “Mojiba Ase's Phoenix Story: How Death, Depression and Divorce revealed her Divinity.” <a href="https://creators.spotify.com/pod/profile/krystal-tomlinson/episodes/Ep44---Mojiba-Ases-Phoenix-Story-How-Death--Depression-and-Divorce-revealed-her-Divinity-e15cd98" target="_blank" rel="noopener">Listen on Spotify</a></li>
+      <li><strong>Reggae Uprising Podcast — “Rastafari Legacy”</strong> (Dec 15, 2021, 1 hr 42 min) — her fullest public profile, and the source for her six book titles. <a href="https://podcast.app/reggae-uprising-podcast-p946618/episodes?page=16" target="_blank" rel="noopener">Reggae Uprising episodes</a></li>
+      <li><strong>Drop Da Biscuit</strong> — her interview plays alongside her own tracks.</li>
+      <li><strong>Chimurenga Radio / Pan African Space Station</strong> (Feb 14, 2023) — a programme on the Mystic Revelation of Rastafari with Mojiba's commentary.</li>
+      <li><strong>Morpheus asks, Mojiba answers</strong> — the virtual podcast with Master Paul. <span class="flag">Link coming from Master Paul</span></li>
+      <li><strong>“I Am Survivor”</strong> — an AMA virtual podcast series with Mojiba as host and constant throughline, campaign “Love Thyself and Thy Neighbor”, ten short questions answered by WhatsApp voice notes; launched Feb 17, 2026. <span class="flag">House record (ChatGPT export, Feb 2026) — labelled as such</span></li>
+    </ul>
+    <h3>“I Am Survivor” — Virtual Podcast Room</h3>
+    <div class="podcast-room" id="survivor-podcast-room">
+      <p class="kick">Virtual Podcast · I Am Survivor</p>
+      <p><strong>“I Am Survivor”</strong> — the AMA virtual podcast series with Mojiba as host and constant throughline, campaign <strong>“Love Thyself and Thy Neighbor”</strong>: ten short questions, answered by WhatsApp voice notes. Launched Feb 17, 2026. This is its room on the plain site — the record above, given a room of its own.</p>
+      <p class="muted">The videos for this room will be sent soon — the three panels below are holding their places, top, middle and bottom. When the videos arrive, each one will go into its panel here.</p>
+      <div class="video-panels" aria-label="I Am Survivor virtual podcast room — three video panels, videos coming soon">
+        <div class="video-panel"><div class="video-screen"><span class="play" aria-hidden="true">▶</span><b>Video 1 — Top Panel</b><span>I Am Survivor podcast video coming soon</span></div></div>
+        <div class="video-panel"><div class="video-screen"><span class="play" aria-hidden="true">▶</span><b>Video 2 — Middle Panel</b><span>I Am Survivor podcast video coming soon</span></div></div>
+        <div class="video-panel"><div class="video-screen"><span class="play" aria-hidden="true">▶</span><b>Video 3 — Bottom Panel</b><span>I Am Survivor podcast video coming soon</span></div></div>
+      </div>
+      <p><span class="flag">Videos coming soon — to be sent for this section</span> <span class="flag">House record (ChatGPT export, Feb 2026) — labelled as such</span></p>
+    </div>
+    <a class="vid" href="https://www.youtube.com/watch?v=uzjJ2Dp-gCY" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Mystic Revelation — On The Airwaves</b><span>YouTube · her father's ensemble</span></span></a>
+  </section>
+
+  <!-- 4 STORY & BOOKS -->
+  <section id="story">
+    <h2>4 · Her Story &amp; Her Books</h2>
+    <figure><img src="assets/pics/portrait.jpg" alt="Portrait of Mojiba Ase in a flowing green dress" /><figcaption>Mojiba in green — her portrait.</figcaption></figure>
+    <p>Born in the <strong>fall of '72</strong>, daughter of Count Ossie. She is a mother of three glorious princesses — among them <strong>Genesis</strong>, who sings, and <strong>Destinee Condison</strong>, a photographer — it was Destinee who photographed the Atmos story of her mother (Jul 18, 2022).</p>
+    <div class="card"><p class="kick">Verified words — Atmos, Jul 18, 2022</p><p>“I trust nature to protect us because she always has for me and my kids.”</p><p>“My hair was not planned. My hair represents my heart.”</p><p>“What you give is what's going to come back to you. But I also know the power of life cannot be destroyed.”</p></div>
+    <h3>Her Books — the whole shelf, honestly labelled</h3>
+    <p>Six titles from one source (Reggae Uprising Podcast, Dec 15, 2021) — plus Amowode from house records. Only one is verified in print:</p>
+    <div class="book"><div class="spine" style="background:#0d5c46">S</div><div><strong>Self Magic</strong> — as Mojiba Romanetti<p style="margin:.2em 0">Paperback, Independently Published, Jun 17, 2020 · 36 pages · <strong>$25.00</strong> · “This book is for anyone who wants to take a deeper journey into self. It reveals the true nature and power of humanity. Medicine for the mind body and soul.”</p><p style="margin:.2em 0"><a href="https://www.amazon.co.uk/self-magic-Mojiba-Romanetti/dp/B08BD9D27R" target="_blank" rel="noopener"><strong>Buy Self Magic — Amazon UK, $25</strong></a></p></div></div>
+    <div class="book"><div class="spine" style="background:var(--green)">P</div><div><strong>Peace Over Anger</strong><p style="margin:.2em 0"><span class="flag">Unverified · listed only</span></p></div></div>
+    <div class="book"><div class="spine" style="background:var(--red)">A</div><div><strong>Akette Fundeh Love — Count Ossie &amp; Mojiba</strong><p style="margin:.2em 0"><span class="flag">Unverified · listed only</span></p></div></div>
+    <div class="book"><div class="spine" style="background:#8a6410">Y</div><div><strong>Yoniverse Journey</strong><p style="margin:.2em 0"><span class="flag">Unverified · listed only</span></p></div></div>
+    <div class="book"><div class="spine" style="background:#5b2a6e">E</div><div><strong>Epiphany — Abuse Theory: Memoirs of Moji</strong><p style="margin:.2em 0"><span class="flag">Unverified · listed only</span></p></div></div>
+    <div class="book"><div class="spine" style="background:#7a4a12">A</div><div><strong>Amowode</strong><p style="margin:.2em 0">House records only. <span class="flag">Unverified — no listing anywhere</span></p></div></div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>The Gallery — All Twenty-Eight Pictures</h2>
+    <p>She is creative — painted art, handmade clothing, designs — and she loves African art. Her handmade <strong>calabash bowls and purses</strong> are artwork too (Atmos verified: she handmakes them).</p>
+    <figure><img src="assets/pics/mango.jpg" alt="Mojiba Ase in a magenta dress before a mango tree" /><figcaption>1 · Before the mango tree — photo by Destinee Condison (Atmos, 2022).</figcaption></figure>
+    <figure><img src="assets/pics/portrait.jpg" alt="Mojiba Ase in a green dress" /><figcaption>2 · The green-dress portrait (about.me).</figcaption></figure>
+    <figure><img src="assets/pics/river.jpg" alt="Mojiba Ase in a river wearing an orange LOVE IS t-shirt and gold veil" /><figcaption>3 · By the river — orange “LOVE IS” tee, gold veil.</figcaption></figure>
+    <figure><img src="assets/pics/lane-pair.jpg" alt="Mojiba Ase in green at a big drum with Lane beside her" /><figcaption>4 · Mojiba and Lane at the big drum.</figcaption></figure>
+    <figure><img src="assets/pics/lane.jpg" alt="Lane in a pink cherry-blossom kimono beside a drum" /><figcaption>5 · Lane in the pink cherry-blossom kimono.</figcaption></figure>
+    <figure><img src="assets/pics/jablogz.jpg" alt="Mojiba Ase smelling a blue flower, eyes closed" /><figcaption>6 · Smelling a blue flower, eyes closed.</figcaption></figure>
+    <figure><img src="assets/pics/signe.jpg" alt="Mojiba Ase beside Signe outdoors, May 2026" /><figcaption>7 · With Signe, May 2026.</figcaption></figure>
+    <figure><img src="assets/pics/skool.jpg" alt="Mojiba Kulchah 777 stylized profile artwork with peacock feathers" /><figcaption>8 · “Mojiba Kulchah 777” — her stylized Skool profile artwork.</figcaption></figure>
+    <figure><img src="assets/pics/ossie.jpg" alt="Count Ossie seated with a hand drum" /><figcaption>9 · Count Ossie, seated with his drum (© The Gleaner Co. Ltd.).</figcaption></figure>
+    <figure><img src="assets/pics/ossie-drummers.jpg" alt="Count Ossie seated with two other drummers" /><figcaption>10 · Count Ossie with two drummers.</figcaption></figure>
+    <figure><img src="assets/pics/wareika-comic.jpg" alt="Wareika Hill comic page from the Trombone Man comic by Adam Reeves" /><figcaption>11 · The Wareika Hill comic page — artwork (Trombone Man comic, Adam Reeves), not a photo.</figcaption></figure>
+    <figure><img src="assets/pics/ossie-memorial-poster.jpg" alt="Poster for the 50th Memorial Gathering for Dada Count Ossie — the Father of Nyabinghi Drumming — Heroes Day, Sunday October 18, 2026, with Count Ossie in a white tam and tunic above three Nyabinghi drums" /><figcaption>12 · The 50th Memorial Gathering poster — for Dada Count Ossie, the Father of Nyabinghi Drumming. Heroes Day, Sunday October 18, 2026, 2PM to 8PM — Grounation, Mystic Revelation of Rastafari Drumming &amp; Chanting. “Isn't it ironic that on Heroes Day a hero transitioned.”</figcaption></figure>
+    <figure><img src="assets/pics/think-life-black-tee.jpg" alt="A young woman with Rasta-coloured braids on a Kingston street wearing Mojiba's black Think Life t-shirt — a gold brain-maze lightbulb above the words Think Life, Life Is a Maze Think Life and Find Your Way Out" /><figcaption>13 · Think Life — the black tee, worn on a Kingston street. Mojiba's words on it: “Life is a maze — think life and find your way out. The only way to conquer negativity is to remain positive.” — Mojiba.</figcaption></figure>
+    <figure><img src="assets/pics/think-life-white-tee.jpg" alt="A young woman with dreadlocks and an orange beret on King Street, Kingston, wearing Mojiba's white Think Life t-shirt with a brain-maze and lightbulb design and the words Life Is a Maze, Find Your Way Out" /><figcaption>14 · Think Life — the white tee, King Street, Kingston. “Think Life — Life Is a Maze, Find Your Way Out.”</figcaption></figure>
+    <figure><img src="assets/pics/book-love.jpg" alt="Book cover — LOVE, A Rasta Girl Story, By Mojiba" /><figcaption>15 · LOVE — A Rasta Girl Story, By Mojiba</figcaption></figure>
+    <figure><img src="assets/pics/book-goddess-glow-guru.jpg" alt="Book cover — GODDESS GLOW GURU, 12 Celestial Mantras, Beauty Is heART!, Mojiba Ase — Celestial Vault" /><figcaption>16 · GODDESS GLOW GURU — 12 Celestial Mantras, Beauty Is heART!, Mojiba Ase — Celestial Vault</figcaption></figure>
+    <figure><img src="assets/pics/book-mojibaism.jpg" alt="Book cover — MOJIBAISM, RETURN TO SELF - Mojiba, A Coffee Book of Sacred Reminders" /><figcaption>17 · MOJIBAISM — RETURN TO SELF - Mojiba, A Coffee Book of Sacred Reminders</figcaption></figure>
+    <figure><img src="assets/pics/book-philosophy-opinions.jpg" alt="Book cover — PHILOSOPHY &amp; OPINIONS OF MOJIBA, By Mojiba Kulchah" /><figcaption>18 · PHILOSOPHY &amp; OPINIONS OF MOJIBA, By Mojiba Kulchah</figcaption></figure>
+    <figure><img src="assets/pics/book-17.jpg" alt="Book cover — 17, Poe-hymns of Spirituality, Philosophy &amp; Self Love, Mojiba Ase'" /><figcaption>19 · 17 — Poe-hymns of Spirituality, Philosophy &amp; Self Love, Mojiba Ase'</figcaption></figure>
+    <figure><img src="assets/pics/book-moji-heartbeat.jpg" alt="Book cover — Moji and the Heartbeat of the Hills, By Shilo E" /><figcaption>20 · Moji and the Heartbeat of the Hills, By Shilo E</figcaption></figure>
+    <figure><img src="assets/pics/book-count-ossie.jpg" alt="Book cover — THE LEGENDARY COUNT OSSIE, TRIBUTES FROM ACROSS THE WORLD, COMPILED BY MOJIBA A.K.A COUNT OSSIE PICKNEY" /><figcaption>21 · THE LEGENDARY COUNT OSSIE — TRIBUTES FROM ACROSS THE WORLD, COMPILED BY MOJIBA A.K.A COUNT OSSIE PICKNEY</figcaption></figure>
+    <figure><img src="assets/pics/book-tias-life-lessons.jpg" alt="Book cover — Tia's Life Lessons by Mojiba" /><figcaption>22 · Tia's Life Lessons by Mojiba</figcaption></figure>
+    <figure><img src="assets/pics/book-relationship-realities.jpg" alt="Book cover — RELATIONSHIP REALITIES FOR YOUNG PEOPLE, A No-BS Guide to Love, Lust, Self-Respect &amp; Sanity, By MOJIBA" /><figcaption>23 · RELATIONSHIP REALITIES FOR YOUNG PEOPLE — A No-BS Guide to Love, Lust, Self-Respect &amp; Sanity, By MOJIBA</figcaption></figure>
+    <figure><img src="assets/pics/book-womb-healing-cards.jpg" alt="Book cover — Mojiba Kulchah, Womb Healing Medit8tion Cards, 30 Sacred Cards For Daily Use" /><figcaption>24 · Mojiba Kulchah — Womb Healing Medit8tion Cards, 30 Sacred Cards For Daily Use</figcaption></figure>
+    <figure><img src="assets/pics/book-ras-tafari.jpg" alt="Book cover — RAS TAFARI &amp; EMPRESS MENEN, Rise and Shine, ACTIVITIES FOR CHILDREN, BY MOJIBA" /><figcaption>25 · RAS TAFARI &amp; EMPRESS MENEN — Rise and Shine, ACTIVITIES FOR CHILDREN, BY MOJIBA</figcaption></figure>
+    <figure><img src="assets/pics/book-amy-jacques-garvey.jpg" alt="Book cover — AMY JACQUES GARVEY, KNOW YOURSELF, Activities For Children, By President Mojiba" /><figcaption>26 · AMY JACQUES GARVEY — KNOW YOURSELF, Activities For Children, By President Mojiba</figcaption></figure>
+    <figure><img src="assets/pics/book-enter-me.jpg" alt="Book cover — ENTER ME, Mojiba Ase - Celestial Vault" /><figcaption>27 · ENTER ME — Mojiba Ase - Celestial Vault</figcaption></figure>
+    <figure><img src="assets/pics/warrior-prayer-hands.jpg" alt="Prayer hands with white doves against a bright blue sky — WARRIOR" /><figcaption>28 · Prayer hands with doves — WARRIOR</figcaption></figure>
+    <div class="card"><p class="muted" style="margin:0 0 8px">The Lane Film — Mojiba at the drum. A gift film from the AMA studio.</p><video controls preload="metadata" playsinline src="assets/lane-film.mp4"></video></div>
+    <p class="copyline">Luna — The Moonlight, Ambassador of Peace · Guardian of the Night, Copyright © 2026 Ask Morpheus Alliance. All rights reserved.</p>
+  </section>
+
+  <!-- 5 SPIRITUAL -->
+  <section id="spiritual">
+    <h2>5 · Scorpio &amp; Destiny — Sharing Spiritual</h2>
+    <figure><img src="assets/pics/skool.jpg" alt="Mojiba Kulchah 777 artwork in red and orange with peacock feathers" /><figcaption>Red and black — her colours. Her “Mojiba Kulchah 777” artwork.</figcaption></figure>
+    <h3>The Scorpio Room</h3>
+    <ul class="clean">
+      <li>She is <strong>Scorpio</strong> — born in the fall of '72, under the sign of depth and rising.</li>
+      <li>Her number is <strong>11</strong> — the master number inside her Life Path 11/2, and the name of her album: <em>11:11</em>.</li>
+      <li><strong>Red and black</strong> are her colours.</li>
+    </ul>
+    <p>Three candles stand in this room — tap each candle to light it and take its teaching:</p>
+    <div class="candles" role="group" aria-label="Three candles — tap each one to light it">
+      <button type="button" class="candle" data-fact="She is Scorpio — born in the fall of '72, under the sign of depth and rising."><span class="flame" aria-hidden="true">🕯️</span><b>Candle I</b><small>Tap to light</small></button>
+      <button type="button" class="candle" data-fact="Her number is 11 — the master number inside her Life Path 11/2, and the name of her album: 11:11."><span class="flame" aria-hidden="true">🕯️</span><b>Candle II</b><small>Tap to light</small></button>
+      <button type="button" class="candle" data-fact="Red and black are her colours — the colours of this room, and of her artwork above."><span class="flame" aria-hidden="true">🕯️</span><b>Candle III</b><small>Tap to light</small></button>
+    </div>
+    <p class="candle-fact muted" id="candleFact" aria-live="polite"></p>
+    <p><span class="flag">Gap, honestly marked: no Scorpio-specific video of hers was found — the films here carry Kingston by night and her own voice instead.</span></p>
+    <h3>Mayan Destiny</h3>
+    <p>Her Mayan sign carries the <strong>vulture — Cib</strong>: the cleanser, the one who clears what is finished so life can begin again. In the Mayan sense she is a <strong>karmic cleanser</strong> — which is why people come to her for healing. Cib clears what is finished so life can begin again — she helps people let the old go.</p>
+    <h3>Virtual Podcast Room</h3>
+    <div class="podcast-room" id="podcast-room">
+      <p class="kick">Virtual Podcast · Morpheus asks, Mojiba answers</p>
+      <p><strong>Podcast with Master Paul (virtual)</strong> — featured here, in the sharing-spiritual section. This is its room on the plain site: Master Paul asks, Mojiba answers.</p>
+      <p class="muted">The videos for this room will be sent soon — the three panels below are holding their places, top, middle and bottom. When the videos arrive, each one will go into its panel here.</p>
+      <div class="video-panels" aria-label="Virtual podcast room — three video panels, videos coming soon">
+        <div class="video-panel"><div class="video-screen"><span class="play" aria-hidden="true">▶</span><b>Video 1 — Top Panel</b><span>Virtual podcast video coming soon</span></div></div>
+        <div class="video-panel"><div class="video-screen"><span class="play" aria-hidden="true">▶</span><b>Video 2 — Middle Panel</b><span>Virtual podcast video coming soon</span></div></div>
+        <div class="video-panel"><div class="video-screen"><span class="play" aria-hidden="true">▶</span><b>Video 3 — Bottom Panel</b><span>Virtual podcast video coming soon</span></div></div>
+      </div>
+      <p><span class="flag">Videos coming soon — to be sent for this section</span></p>
+    </div>
+    <a class="vid" href="https://www.youtube.com/watch?v=cHde6Ijdrwg" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Kingston By Night</b><span>YouTube</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=qk0-Drnm7r8" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Kingston Nights</b><span>YouTube</span></span></a>
+  </section>
+
+  <!-- 6 WELLNESS -->
+  <section id="wellness">
+    <h2>6 · Wellness — Master Thyself</h2>
+    <figure><img src="assets/pics/river.jpg" alt="Mojiba Ase standing in a river in an orange LOVE IS t-shirt and a sheer gold veil" /><figcaption>By the river — “LOVE IS” worn on her chest, standing in living water.</figcaption></figure>
+    <p>She is founder of <strong>S.E.L.F LOVE WORLD</strong> and of <strong>J.R.A.W.I</strong> (Reggae Uprising, Dec 15, 2021).</p>
+    <div class="card"><p class="kick">Her formula</p><p class="bigquote">M = S × T × V × A</p><p><strong>Mindset · Source · Thought · Vibration · Action.</strong> And her verified teaching: <em>“MENTAL HEALTH IS YOUR ULTIMATE WEALTH. SELF LOVE IS THE ULTIMATE. WITHOUT IT LIFE IS WORTHLESS.”</em></p></div>
+    <p>Her workshops with <strong>Empress Isheba</strong> of Alkebulan Empress Sounds: <strong>Fri Jun 26, 2026, 11am–2pm, online</strong> — “Mental Health &amp; Wholesome Livity”. And <strong>Sun Sep 27, 2026, 7–9pm EST</strong> — “Return To Self”: how to choose peace, knowing your purpose, honoring your presence.</p>
+    <h3>Her Natural Healing</h3>
+    <p>Verified by Atmos (Jul 18, 2022): <strong>magenta Madagascar periwinkle</strong> brewed as tea for colds; <strong>aloe gel</strong> with juice, honey, lemon and lavender for stomach-virus tonics. She handmakes her own line of <strong>clothing, oils and hair moisturizers</strong>, and carves <strong>bowls and purses from the calabash tree</strong>.</p>
+    <div class="card"><p class="bigquote">“I trust nature to protect us because she always has for me and my kids.”</p><p class="muted">— Mojiba Ase, Atmos, Jul 18, 2022</p></div>
+  </section>
+
+  <!-- 7 NUMBERS & GHANA -->
+  <section id="numbers">
+    <h2>7 · Numerology &amp; Ghana</h2>
+    <div class="stats">
+      <div class="stat"><b>11/2</b><span>Life Path</span></div>
+      <div class="stat"><b>1</b><span>Attitude — the Director</span></div>
+      <div class="stat"><b>8</b><span>Psyche</span></div>
+    </div>
+    <p>First-name numerology and the life path of the day; the nine attitudes; attitude number plus the realm of the day — taught her way.</p>
+    <a class="vid" href="https://www.youtube.com/watch?v=ZJFJNd1wo7U" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Numerology Teaching I</b><span>YouTube</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=oLWyIDmQlRw" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Numerology Teaching II</b><span>YouTube</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=17IOcXxCRkI" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Numerology Teaching III</b><span>YouTube</span></span></a>
+    <p>More: <a href="https://www.youtube.com/watch?v=H7gtG9lWx6c" target="_blank" rel="noopener">Teaching IV</a> · <a href="https://www.youtube.com/watch?v=_riG-Y-mutY" target="_blank" rel="noopener">Teaching V</a></p>
+    <h3>Ghana &amp; Pan-Africa</h3>
+    <p>She is <strong>Afua</strong> — the Akan day-name for a Friday-born girl (a Friday boy is Kofi). And <strong>Anansi</strong>, the Akan trickster-spider who carried the stories across the water. Read him in full: <a href="https://americanliterature.com/childrens-stories/how-anansi-got-his-stories" target="_blank" rel="noopener">“How Anansi Got His Stories”</a> (Barker &amp; Sinclair, 1917) · <a href="https://www.britannica.com/topic/Ananse" target="_blank" rel="noopener">Britannica on Ananse</a> · <a href="https://smarthistory.org/adinkra-cloth/" target="_blank" rel="noopener">Smarthistory, Adinkra cloth</a>.</p>
+    <p>Two threads are kept distinct in this house, the way the research keeps them: the Ghana thread (Akan, Anansi, kente, adinkra) lives here. The Congo thread — Kumina — lives in the Roots &amp; Shrine room below. They are not the same thread.</p>
+    <div class="grid2">
+      <div class="tile"><b>🌀 Sankofa</b><p>Learn from the past to prepare for the future.</p></div>
+      <div class="tile"><b>☀️ Gye Nyame</b><p>“(I fear no one) except God.”</p></div>
+      <div class="tile"><b>🐏 Dwennimmen</b><p>The ram's horns — humility and strength.</p></div>
+      <div class="tile"><b>🕸️ Kente</b><p>The spider-web legend: two farmers watched a spider spin its web, and wove what they saw. Colours: red — sacrifice · blue — peace · green — growth · yellow/gold — wealth and royalty.</p></div>
+    </div>
+    <a class="vid" href="https://www.youtube.com/watch?v=yxN45R1KP5Q" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Fante-Akan Day Names</b><span>YouTube · Friday girl = Afua</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=WZYg8w3gabs" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Anansi — The Stories Begin</b><span>YouTube</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=j0FcJ9pX0cE" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Anansi And The Pot Of Wisdom</b><span>YouTube</span></span></a>
+    <p>More Anansi: <a href="https://www.youtube.com/watch?v=-ssGIDqdfk4" target="_blank" rel="noopener">Anansi III</a> · <a href="https://www.youtube.com/watch?v=dvsoKem53Ko" target="_blank" rel="noopener">told by Denzel Washington (UB40)</a> · <a href="https://www.youtube.com/watch?v=m3wHUheVyX8" target="_blank" rel="noopener">Anansi V</a> · <a href="https://www.youtube.com/watch?v=y12kU317q6Y" target="_blank" rel="noopener">Anansi VI</a>. More Ghana: <a href="https://www.youtube.com/watch?v=O185BUM5Sz4" target="_blank" rel="noopener">Ghana II</a> · <a href="https://www.youtube.com/watch?v=6M5kEnirY-E" target="_blank" rel="noopener">Ghana III</a> · <a href="https://www.youtube.com/watch?v=lzmQCRmq1PA" target="_blank" rel="noopener">Ghana IV</a> · <a href="https://www.youtube.com/watch?v=Ai-soYz4E8w" target="_blank" rel="noopener">Ghana V</a> · <a href="https://www.youtube.com/watch?v=orAZ9W7F52U" target="_blank" rel="noopener">Ghana VI</a> · <a href="https://www.youtube.com/watch?v=H6ZH44DB6Bo" target="_blank" rel="noopener">Ghana VII</a>.</p>
+  </section>
+
+  <!-- 8 SHOP -->
+  <section id="shop">
+    <h2>8 · The Shop — Mojiba Teez Much &amp; Such</h2>
+    <p>This shop is a <strong>mockup on her own website</strong> — <a href="https://mojibaasethemogul.com/" target="_blank" rel="noopener">mojibaasethemogul.com</a>. She does not sell through anybody else online; she sells on her own site. Everything is shelved here with every price marked <strong>PENDING</strong> — no invented prices, no outside shop links. Her brand is real: <strong>“Mojiba Teez Much &amp; Such”</strong> (about.me, 2012).</p>
+    <div class="grid2">
+      <div class="tile"><b>👕 Motivational Teez</b><p>Unusual motivational tees — her written word, worn.</p><p class="price">Price pending</p></div>
+      <div class="tile"><b>🧣 Shawls</b><p>From Mojiba Teez Much &amp; Such.</p><p class="price">Price pending</p></div>
+      <div class="tile"><b>👗 Wrap Skirts &amp; Dresses</b><p>Unique wrap skirts and dresses, handmade.</p><p class="price">Price pending</p></div>
+      <div class="tile"><b>👑 Head Wraps</b><p>Crowns, in cloth.</p><p class="price">Price pending</p></div>
+      <div class="tile"><b>🧴 Natural Body Products</b><p>She designs them herself — handmade oils and hair moisturizers (Atmos verified).</p><p class="price">Price pending</p></div>
+      <div class="tile"><b>🥣 Calabash Bowls &amp; Purses</b><p>Carved by her own hands from the calabash tree (Atmos verified).</p><p class="price">Price pending</p></div>
+      <div class="tile"><b>🫙 Scented Drums — Moji's Essence</b><p>Perfume oil — a brown amber spray bottle “Scented Drums” with Count Ossie's portrait; body oils “Made in Holy Love Jamaica W.I.” (<a href="https://www.instagram.com/p/DXUcaJwEUDd/" target="_blank" rel="noopener">see the post</a>)</p><p class="price">Price pending</p></div>
+      <div class="tile"><b>📚 Her Six Books</b><p>The full shelf above. Five are listed-only; <em>Self Magic</em> is the one real buy — $25 at Amazon UK.</p><p class="price">Price pending (except Self Magic, $25)</p></div>
+      <div class="tile"><b>💿 11:11 — The Album</b><p>CDr gatefold digipack (Discogs).</p><p class="price">Price pending</p></div>
+      <div class="tile"><b>🎵 Black Rasta Woman — EP</b><p>Four tracks, 2017 listing (Online Radio Box).</p><p class="price">Price pending</p></div>
+    </div>
+  </section>
+
+  <!-- 9 RADIO & FILM -->
+  <section id="radio">
+    <h2>9 · Radio &amp; The Movie Theatre</h2>
+    <figure><img src="assets/pics/ossie-drummers.jpg" alt="Count Ossie seated with two other drummers" /><figcaption>Count Ossie with two drummers — the sound Jamaican radio was built on.</figcaption></figure>
+    <p>Jamaica, on the dial — listen to 70+ stations in the browser at <a href="https://radiojm.net/" target="_blank" rel="noopener"><strong>radiojm.net</strong></a>, no account needed: Radio Jamaica 94FM · FAME 95 FM · ZIP 103 FM · KOOL 97FM · Fyah 105 FM · The Edge 105 FM · Bess 100 FM · Love 101 FM · Gospel JA FM · Nationwide 90FM · Riddim FM · SLEEK Radio 93FM · KLAS ESPN Sports Radio · GT Reggae Radio · Alpha Boys School Radio.</p>
+    <p><strong>Her own radio:</strong> the Chimurenga / Pan African Space Station programme (Feb 14, 2023); Drop Da Biscuit; Roots 96.1 FM with Denise Isis Miller (Mar 2026); and “COUNT OSSIE PICKNEY” bookings.</p>
+    <a class="vid" href="https://www.youtube.com/watch?v=uzjJ2Dp-gCY" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Mystic Revelation — Broadcast Session</b><span>YouTube</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=AdutMc41RD0" target="_blank" rel="noopener"><span class="play">▶</span><span><b>“Holy Mount Zion” — Karl Bryan &amp; Count Ossie (1970)</b><span>YouTube · a Coxsone Dodd recording</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=nZaVv4IuifI" target="_blank" rel="noopener"><span class="play">▶</span><span><b>“Lumba” — Count Ossie</b><span>YouTube</span></span></a>
+    <h3>Tonight at the Theatre</h3>
+    <figure><img src="assets/pics/wareika-comic.jpg" alt="Wareika Hill comic page — artwork from the Trombone Man comic" /><figcaption>The Wareika Hill comic page — artwork (Trombone Man comic, Adam Reeves). Tonight's poster.</figcaption></figure>
+    <a class="vid" href="https://www.youtube.com/watch?v=-0PIT4NsuOA" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Count Ossie — From The Reggae Museum</b><span>YouTube</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=2tfJpcBlp-M" target="_blank" rel="noopener"><span class="play">▶</span><span><b>“Once Upon A Time… Count Ossie 1926~1976 — The Heartbeat of Wareika”</b><span>YouTube · Lyric Poupette tribute, 2026</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=f6taXVEOqQc" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Grounation Day — Haile Selassie's Visit, Apr 21, 1966</b><span>YouTube</span></span></a>
+    <p>Also showing: <a href="https://www.youtube.com/watch?v=dUJ9FqNWKA4" target="_blank" rel="noopener">More from the Reggae Museum</a> · <a href="https://www.youtube.com/watch?v=11J_vCyozbU" target="_blank" rel="noopener">The Templehall Estate tribute night</a> · <a href="https://www.youtube.com/watch?v=MJWICjbDCrI" target="_blank" rel="noopener">A 1974 clip with Cedric Im Brooks</a> (description per Testpressing; the video itself was not viewed) · <a href="https://www.youtube.com/watch?v=oSdvEvYwntg" target="_blank" rel="noopener">Rockfort Rock — Dean Fraser</a> · <a href="https://www.youtube.com/watch?v=KBnAKH6Rd00" target="_blank" rel="noopener">Nyabinghi I</a> · <a href="https://www.youtube.com/watch?v=eNBPniDJSFM" target="_blank" rel="noopener">Nyabinghi II</a> · <a href="https://www.youtube.com/watch?v=7kWXLPd1Y3w" target="_blank" rel="noopener">His own voice — Kingston interview, Jun 14, 1972</a> (the original tape, kept as it is).</p>
+  </section>
+
+  <!-- 10 PLAY -->
+  <section id="play">
+    <h2>10 · Entertainment &amp; Games</h2>
+    <figure><img src="assets/pics/lane-pair.jpg" alt="Mojiba Ase in green at a big drum with Lane beside her" /><figcaption>Mojiba and Lane at the big drum.</figcaption></figure>
+    <p>She performs with the <strong>Mystic Revelation of Rastafari</strong> — her father's own ensemble, still playing. Hear her on the <strong>Inner Light Riddim</strong> (OPL Music): <a href="https://open.spotify.com/embed/album/2RRF7lFGQaoMqtPpYeqGck" target="_blank" rel="noopener">the album on Spotify</a>.</p>
+    <div class="drumrow">
+      <div class="drum"><div class="d">🪘</div><strong>Funde</strong><p style="margin:.3em 0;font-size:15px;color:var(--muted)">the heartbeat — the steady one-two, the heart telling us to do good</p></div>
+      <div class="drum"><div class="d">🪘</div><strong>Bass</strong><p style="margin:.3em 0;font-size:15px;color:var(--muted)">the thunder — the foundation, keeps the time</p></div>
+      <div class="drum"><div class="d">🪘</div><strong>Repeater</strong><p style="margin:.3em 0;font-size:15px;color:var(--muted)">the spirit — improvisation, the voice of the spirit</p></div>
+    </div>
+    <p>And in Oct 2026, Nat Birchall's “Peace &amp; Blessings” honoured her father with all three Nyabinghi drums sounding.</p>
+    <p>The games here are drawn from <strong>Fatherland</strong> and <strong>ProPhete Universal</strong> — the house's own shelves. <span class="flag">Games coming from the house — the inventory is to be confirmed; no game titles are invented here</span></p>
+    <a class="vid" href="https://www.youtube.com/watch?v=92BQRsHioIw" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Nyabinghi — With Sizzla, Bob Marley Museum 2012</b><span>YouTube</span></span></a>
+  </section>
+
+  <!-- 11 ROOTS & SHRINE -->
+  <section id="roots">
+    <h2>11 · Her Roots &amp; Her Father's Shrine</h2>
+    <figure><img src="assets/pics/ossie.jpg" alt="Count Ossie seated with a hand drum, white tam and tunic" /><figcaption>Count Ossie — Oswald Williams (© The Gleaner Co. Ltd.).</figcaption></figure>
+    <figure><img src="assets/ossie-memorial.jpg" alt="Poster for the 50th Memorial Gathering for Dada Count Ossie, Heroes Day, Sunday October 18, 2026" /><figcaption>The 50th Memorial Gathering poster — Heroes Day, Oct 18, 2026.</figcaption></figure>
+    <div class="card"><p class="kick">On his bass drum — Psalm 133</p><p class="bigquote">“Behold how good and how pleasant it is for brethren to dwell together in unity.”</p></div>
+    <p><strong>Oswald Williams — Count Ossie</strong> — born <strong>26 March 1926</strong> in St. Thomas; passed <strong>Oct 18, 1976</strong>, aged 50, <strong>on National Heroes Day</strong>. Master drummer of <strong>Wareika Hill</strong>; founder of the <strong>Mystic Revelation of Rastafari</strong> (formed 1970, with Cedric “Im” Brooks and The Mystics).</p>
+    <p><strong>His life:</strong> raised in <strong>Bito</strong>, a quarrying village above Bull Bay; drums in the Boys' Brigade and a marching band; Salt Lane, the Dungle, Brother Job, Watto King; Hurricane Charlie destroyed the Salt Lane camp in 1951; then the Wareika Hills camp off Adastra Road near Rockfort — groundations of 3–7 days, and the musicians who climbed the hill: Roland Alphonso, Cedric Brooks, Rico Rodriguez, Tommy McCook, Johnny Moore, Ernest Ranglin, Don Drummond, Jackie Mittoo, Lloyd Knibb, Wilton “Big Bra” Gaynair.</p>
+    <p>He performed for <strong>Haile Selassie I on Apr 21, 1966</strong> — still kept as <strong>Grounation Day</strong>. Gold medals at the Festival of Arts, 1965 and 1966. Carifesta, Guyana, 1972. <strong>“Oh Carolina”</strong> (Folkes Brothers, 1959/1960) — the first commercially released single to bring Rastafari traditional music into popular music, with his drums on it.</p>
+    <div class="stats">
+      <div class="stat"><b>1973</b><span>Grounation — the triple LP</span></div>
+      <div class="stat"><b>1975</b><span>Tales of Mozambique</span></div>
+      <div class="stat"><b>1968</b><span>Soul Drums — a 7″ single</span></div>
+    </div>
+    <p><strong>2026 — his centenary year:</strong> his 100th birth year and 50 years since his passing. The <strong>Grounation centennial, Mar 26, 2026</strong>, at the House of Dread, Kingston — her slot billed <strong>“AKWAABA–Mojiba-Time”</strong>. And the <strong>50th memorial, Heroes Day, Oct 18, 2026, 2–8 PM</strong> — fifty years to the day since he transitioned on that same Heroes Day.</p>
+    <a class="vid" href="https://www.youtube.com/watch?v=vhuSOOm33f0" target="_blank" rel="noopener"><span class="play">▶</span><span><b>The Tribute Film — Count Ossie Rising</b><span>YouTube · Master Paul's tribute film, Mar 20, 2026 — her verdict: “You did it justice!”</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=iuj8zEEUkS0" target="_blank" rel="noopener"><span class="play">▶</span><span><b>“Four Hundred Years” — Grounation (1973)</b><span>YouTube</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=biJYDeO_LYg" target="_blank" rel="noopener"><span class="play">▶</span><span><b>“Narration” — From Grounation</b><span>YouTube</span></span></a>
+    <p>His son <strong>Time</strong> plays the fundae drum in the group today. And his portrait rides into the world on her “Scented Drums” oil, in the Shop above.</p>
+
+    <h3>Jamaica Roots — The Seven National Heroes</h3>
+    <div class="grid2">
+      <div class="tile"><b>Nanny of the Maroons</b><p>Queen Nanny — Maroon leader of the Windward Maroons, who held Nanny Town against the British.</p></div>
+      <div class="tile"><b>Marcus Garvey</b><p>Pan-African leader — the Black Star, and the Garvey thread in her father's teachings.</p></div>
+      <div class="tile"><b>Paul Bogle</b><p>Baptist deacon of Stony Gut, St. Thomas — leader of the Morant Bay protest, 1865.</p></div>
+      <div class="tile"><b>George William Gordon</b><p>Assemblyman who stood with the poor of St. Thomas — executed after Morant Bay.</p></div>
+      <div class="tile"><b>Sam Sharpe</b><p>Baptist preacher who led the 1831 Christmas Rebellion in St. James.</p></div>
+      <div class="tile"><b>Alexander Bustamante</b><p>Labour leader and Jamaica's first prime minister.</p></div>
+      <div class="tile"><b>Norman Manley</b><p>Statesman and premier — architect of modern Jamaica.</p></div>
+      <div class="tile"><b>And the resistance between them</b><p><strong>Tacky's War</strong> (1760) and <strong>Three-Finger Jack</strong> (Mansong, d. 1781).</p></div>
+    </div>
+    <p><strong>The Kumina thread:</strong> Kumina came from the <strong>Congo / Central Africa</strong>, brought by indentured labourers from the Congo-Angola region in the 1840s–1860s, centred in <strong>St. Thomas parish — the birthplace of Kumina</strong>, Count Ossie's own parish. Its drums — <strong>Kbandu</strong> and <strong>Playing Cast</strong> — directly influenced Nyabinghi drumming. Dr Olive Lewin called it the strongest African retention in Jamaican folk culture.</p>
+    <p><strong>She was there:</strong> the <strong>Cudjoe Salute</strong> Maroon festival, Feb 27–Mar 1, 2025, Maroon Town, St. James — “Mojiba” on the lineup. And at the Templehall Estate “Freedom Sounds” tribute, Oct 25, 2009, Mojiba sang (Jamaica Gleaner).</p>
+    <p>More Kingston: <a href="https://www.youtube.com/watch?v=Cvk92thImwQ" target="_blank" rel="noopener">Kingston II</a> · <a href="https://www.youtube.com/watch?v=zL117xuCJMI" target="_blank" rel="noopener">Kingston III</a> · <a href="https://www.youtube.com/watch?v=cHde6Ijdrwg" target="_blank" rel="noopener">Kingston IV</a> · <a href="https://www.youtube.com/watch?v=qk0-Drnm7r8" target="_blank" rel="noopener">Kingston V</a>.</p>
+    <div class="card"><p class="kick">The village fundraiser</p><p><strong>“Revive Count Ossie Community Center”</strong> — GoFundMe, organized by <strong>Mani J</strong>, East Kingston: a new roof, fresh paint, drums, a kitchen, a gift shop — and Mojiba named in it as bringing healing and self-love there. <a href="https://www.gofundme.com/f/revive-count-ossie-community-center/cl/o" target="_blank" rel="noopener"><strong>Give on GoFundMe</strong></a>.</p></div>
+    <a class="vid" href="https://www.youtube.com/watch?v=kZCJCBlLFEk" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Nanny Of The Maroons I</b><span>YouTube</span></span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=JHN1WzpqKSc" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Nanny Of The Maroons II</b><span>YouTube</span></span></a>
+  </section>
+
+  <!-- CONNECT -->
+  <section id="connect">
+    <h2>Connect</h2>
+    <figure><img src="assets/pics/skool.jpg" alt="Mojiba Kulchah 777 Skool profile artwork" /><figcaption>Her Skool profile artwork — “Mojiba Kulchah 777”.</figcaption></figure>
+    <ul class="clean">
+      <li>🎓 <strong>Skool:</strong> <a href="https://www.skool.com/@mojiba-kulchah-7829" target="_blank" rel="noopener">@mojiba-kulchah-7829</a> — “Mental Health – Self Love Educator. Founder of Mojiba Kulchah 777. Daughter of Count Ossie.”</li>
+      <li>📸 <strong>Instagram:</strong> <a href="https://www.instagram.com/Selflove_cures/" target="_blank" rel="noopener">@Selflove_cures</a> · @countossiepickney_mojibaism777 · J.R.A.W.I's own page @countossiepickney_arts</li>
+      <li>🧵 <strong>Threads:</strong> @countossiepickney_mojibaism777</li>
+      <li>📘 <strong>Facebook:</strong> “Oase Ashanti Mojiba”</li>
+      <li>🌐 <strong>Her site:</strong> <a href="https://mojibaasethemogul.com/" target="_blank" rel="noopener">mojibaasethemogul.com</a></li>
+      <li>✉️ <strong>Booking &amp; J.R.A.W.I:</strong> countossiepickney@gmail.com</li>
+    </ul>
+    <p><strong>J.R.A.W.I</strong> — Journey Reggae Artistes Written Innerviews: her written interview series with reggae artistes. Recent features, Nov 2026: Dahvid Slur, Blaak Lung, Ras Fuego, Tellah Dawkins, “Legendary Corey Harris”.</p>
+  </section>
+
+  <!-- LIBRARY — MASTER PAUL'S 43 SITES -->
+  <section id="library">
+    <h2>The Library — Master Paul's 43 Sites</h2>
+    <p class="lede">Every site in Master Paul's ChatGPT library, shelved in one place.</p>
+    <p>Built by <strong>Mobi-27 (Dot)</strong> — Master Paul's ChatGPT builder, the little white cloud called Blossie — from his voice on Dec 2, in the account signed in as askmorpheus. <strong>43 sites in total: 41 with a live link, 2 with no live or preview link yet</strong> — <strong>AMA · Suite D138 — Jamaica</strong> (#6) and <strong>LaQuilla Estate — Cinematic Tour</strong> (#30), shelved below in their places, honestly marked. The two sites named “AMA MovieRate” (#8 and #9) are separate projects. There are <strong>no Shelby sites</strong> in this account — no Shelby Fine Cuisine site among the 43.</p>
+    <ol class="sitelist">
+      <li><span class="n">1</span><a href="https://ama-seeker-registration.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA · Seeker registration</a></li>
+      <li><span class="n">2</span><a href="https://ama-pandora-welcome.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA · Pandora's Welcome</a></li>
+      <li><span class="n">3</span><a href="https://ama-home-console.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA Home · Welcome home</a></li>
+      <li><span class="n">4</span><a href="https://ama-cobalt-destiny-rooms.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA — The Destiny Rooms</a></li>
+      <li><span class="n">5</span><a href="https://ama-elysium-d138.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA Elysium · Suite D138</a></li>
+      <li><span class="n">6</span><span class="nolink">AMA · Suite D138 — Jamaica <span class="flag">No live link yet</span></span></li>
+      <li><span class="n">7</span><a href="https://ama-who-am-i-challenge.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA · Who Am I? Challenge</a></li>
+      <li><span class="n">8</span><a href="https://ama-movierate-film-journal.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA MovieRate — film journal</a></li>
+      <li><span class="n">9</span><a href="https://ama-movierate.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA MovieRate</a></li>
+      <li><span class="n">10</span><a href="https://roam-meeting-mockup.askmorpheus.chatgpt.site" target="_blank" rel="noopener">Pangaea · Ask Morpheus Alliance</a></li>
+      <li><span class="n">11</span><a href="https://amaloveu-connection.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMALOVEU · Find Your Kind of Love</a></li>
+      <li><span class="n">12</span><a href="https://ama-morpho-card.askmorpheus.chatgpt.site" target="_blank" rel="noopener">Morpho Card · AMA</a></li>
+      <li><span class="n">13</span><a href="https://amaloveu-connect.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMALOVEU — Connection starts with you</a></li>
+      <li><span class="n">14</span><a href="https://amalab-creative-studio.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMALAB — Ideas into experiences</a></li>
+      <li><span class="n">15</span><a href="https://amalabs-sample-studio.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMALABS — Made for your next big idea</a></li>
+      <li><span class="n">16</span><a href="https://ama-genesis-private.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA · Your Personal Realm</a></li>
+      <li><span class="n">17</span><a href="https://ama-seekers-shop.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA — The Seeker's Shop</a></li>
+      <li><span class="n">18</span><a href="https://amaloveu-restored.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMALOVEU RESERVATION</a></li>
+      <li><span class="n">19</span><a href="https://amaloveu-cinematic-welcome.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMALOVEU · Cinematic Welcome</a></li>
+      <li><span class="n">20</span><a href="https://ama-muse-blue-ama-site.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA muse-outofCountry</a></li>
+      <li><span class="n">21</span><a href="https://ama-muse-promo-mockup.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA — Muse Promo</a></li>
+      <li><span class="n">22</span><a href="https://ama-ask-morpheus-airways.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA · Ask Morpheus Airways</a></li>
+      <li><span class="n">23</span><a href="https://ama-numerology-reader.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA · Numerology &amp; Ask Morpheus</a></li>
+      <li><span class="n">24</span><a href="https://coinpoker-design-mockup.askmorpheus.chatgpt.site" target="_blank" rel="noopener">CoinPoker · Design Mockup</a></li>
+      <li><span class="n">25</span><a href="https://ama-ana-awake-health.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA Health Is Wealth · Ana Awake Land</a></li>
+      <li><span class="n">26</span><a href="https://ama-website-services.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA · Website Design &amp; Rescue</a></li>
+      <li><span class="n">27</span><a href="https://ama-pangaea.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA Pangaea · Ask Morpheus Alliance</a></li>
+      <li><span class="n">28</span><a href="https://deana-house-fitness-tour.askmorpheus.chatgpt.site" target="_blank" rel="noopener">Deana's House &amp; Fitness — Cinematic Tour</a></li>
+      <li><span class="n">29</span><a href="https://ama-we-connect.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA — We Fly to Connect</a></li>
+      <li><span class="n">30</span><span class="nolink">LaQuilla Estate — Cinematic Tour <span class="flag">No live link yet</span></span></li>
+      <li><span class="n">31</span><a href="https://aoyaanew-product-mockup.askmorpheus.chatgpt.site" target="_blank" rel="noopener">Aoyaanew Product Mockup</a></li>
+      <li><span class="n">32</span><a href="https://ama-virtual-staging.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA Virtual Staging</a></li>
+      <li><span class="n">33</span><a href="https://ama-personal-keys.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA — Know Thyself</a></li>
+      <li><span class="n">34</span><a href="https://ama-labs-elevator.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA LABS</a></li>
+      <li><span class="n">35</span><a href="https://la-quilla-estate-mockup.askmorpheus.chatgpt.site" target="_blank" rel="noopener">La Quilla Estate — Exact Mockup</a></li>
+      <li><span class="n">36</span><a href="https://closet-bundle-remix.askmorpheus.chatgpt.site" target="_blank" rel="noopener">Closet Bundle — Editable Remix</a></li>
+      <li><span class="n">37</span><a href="https://ama-seeker-alliance.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA — Ask Morpheus Alliance</a></li>
+      <li><span class="n">38</span><a href="https://ama-health-is-wealth.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA — Health Is Wealth Restaurant</a></li>
+      <li><span class="n">39</span><a href="https://contax360-pandora-lee.askmorpheus.chatgpt.site" target="_blank" rel="noopener">Contax360 · Pandora Lee Experience</a></li>
+      <li><span class="n">40</span><a href="https://ama-web-studio.askmorpheus.chatgpt.site" target="_blank" rel="noopener">AMA Website Studio — Under Jarvis-27</a></li>
+      <li><span class="n">41</span><a href="https://jjb-stylish-anniversary.askmorpheus.chatgpt.site" target="_blank" rel="noopener">JJB Stylish · Five Years of Style</a></li>
+      <li><span class="n">42</span><a href="https://built-by-d-hamilton.askmorpheus.chatgpt.site" target="_blank" rel="noopener">Precision Physique — Built by D</a></li>
+      <li><span class="n">43</span><a href="https://jjb-stylish-redesign.askmorpheus.chatgpt.site" target="_blank" rel="noopener">JJB Stylish Redesign</a></li>
+    </ol>
+    <p class="muted">The library list comes from Mobi-27's report to the house, Dec 5, 2026 — every link above is copied from that record. Each site opens in a new tab.</p>
+  </section>
+
+</main>
+
+<div class="wrap"><p class="scrollhint">You are inside — the whole site is on this one page. It drifts down slowly with her music behind it; touch it any time and it waits for you, then after a quiet minute it drifts on again. At the bottom it rests a moment, floats back to the top, rests there too, and starts the journey over.</p></div>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Mojiba Asé</strong> — her whole world on one page: identity, music, word &amp; voice, story &amp; books, the gallery, Scorpio &amp; destiny, wellness, numerology &amp; Ghana, the shop, radio &amp; film, play, roots &amp; shrine — and the library of Master Paul's 43 sites. Her real home on the web is <a href="https://mojibaasethemogul.com/" target="_blank" rel="noopener">mojibaasethemogul.com</a>. Hero photo by her daughter Destinee Condison (Atmos, Jul 18, 2022). The background sound on this page is a soft wind-up music box — the same recording that plays on Luna's own page — playing twice behind the scroll, then fading away; the Sound button turns it off at any time. Her father's real drums are still to come.</p>
+    <p><strong>Copyright</strong><br>
+    © 2026 Mojiba Asé (Mojiba Ase · Count Ossie Pickney). All rights reserved. Her poems, songs, books, artwork, designs and the Think Life word are hers; no part of her work may be reproduced or sold without her permission. Photographs belong to their makers and are credited where they appear. Count Ossie's recordings, image and legacy remain the heritage of his family and the Mystic Revelation of Rastafari. Her words quoted “over the door” are from her about.me profile (© 2012, Mojiba).</p>
+    <p class="muted">Sources: about.me/MOJIBA (2012) · Reggae Uprising, Dec 15, 2021 · Good Gas Mondays Ep. 44, Aug 2, 2021 · Atmos, Jul 18, 2022 · Discogs, <em>11:11 Reflekshon Of Count Ossie</em> · Amazon UK, <em>Self Magic</em> listing · IRIE Records catalogue, Jan 2018 · Jamaica Gleaner (Templehall, 2009) · Britannica, Ananse · Smarthistory, Adinkra cloth · Wikipedia, Count Ossie &amp; the Jamaican radio stations list · radiojm.net · The Reggae Museum (YouTube).</p>
+    <p class="copyline">Copyright © 2026 Mojiba Asé · S.E.L.F LOVE WORLD · Mojiba Kulchah 777 — All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Soft music box — Luna's own background sound: a real wind-up music-box
+     recording of Brahms' Lullaby, the same file that plays on Luna's splash.
+     It starts only in the enter tap, plays twice, fades out, and stops. -->
+<audio id="musicBox" src="assets/music-box.mp3" preload="auto"></audio>
+
+<script>
+(function(){
+  "use strict";
+  /* ---------- Always open at the top ---------- */
+  if('scrollRestoration' in history){ history.scrollRestoration='manual'; }
+  function toTop(){ try{ window.scrollTo(0,0); }catch(e){} }
+  toTop();
+
+  var splash=document.getElementById('splash');
+  /* The welcome is the top of the page, not a gate: the site is "entered"
+     from the moment it opens, so the rooms below are reachable at once
+     and the slow drift can start on its own. Sound still needs a tap. */
+  var entered=true, wantMusic=true, musicOn=false, videoHold=false;
+  var reduced=!!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  /* ---------- Kingston clock + temperature (splash and hero card) ---------- */
+  function setAll(cls, txt){ var els=document.querySelectorAll('.'+cls); for(var i=0;i<els.length;i++) els[i].textContent=txt; }
+  function ksClock(){
+    try{
+      var s=new Intl.DateTimeFormat('en-JM',{timeZone:'America/Jamaica',weekday:'short',hour:'numeric',minute:'2-digit'}).format(new Date());
+      setAll('ks-time', s+' in Kingston');
+    }catch(e){}
+  }
+  ksClock(); setInterval(ksClock,30000);
+  try{
+    fetch('https://api.open-meteo.com/v1/forecast?latitude=17.997&longitude=-76.793&current=temperature_2m')
+      .then(function(r){ return r.json(); })
+      .then(function(j){ if(j&&j.current) setAll('ks-temp', Math.round(j.current.temperature_2m)+'°C in Kingston now'); })
+      .catch(function(){ setAll('ks-temp',''); setAll('ks-sep',''); });
+  }catch(e){}
+
+  /* ---------- Sound: Luna's music box — starts only in the enter tap ----------
+     A real wind-up music-box recording (Brahms' Lullaby — the same file
+     that plays on Luna's own splash), low behind the page. It starts
+     only when the visitor taps "enter" — never before a tap. It plays
+     through TWICE, fades out over the last few seconds of the second
+     play, then stops for good: no tap anywhere restarts it after that.
+     The Sound buttons (one under the enter button, one in the menu)
+     silence it at any time, or bring it back if it was silenced by
+     hand before the two plays were through. While the prayer video is
+     playing the box stays paused — the prayer has its own sound and
+     never has the box under it — and it resumes when the prayer ends
+     or is paused. */
+  var musicBox=document.getElementById('musicBox');
+  var musicBtns=document.querySelectorAll('.musicBtn');
+  var musicCycles=0, musicFading=false, musicFadeInt=null, musicDone=false, musicStarted=false;
+  var MUSIC_VOL=0.5, MUSIC_PLAYS=2, MUSIC_FADE_S=4.5;
+  if(musicBox){ try{ musicBox.volume=MUSIC_VOL; }catch(e){} }
+  function setMusicBtns(label, off, disabled){
+    for(var i=0;i<musicBtns.length;i++){
+      musicBtns[i].textContent=label;
+      musicBtns[i].classList.toggle('off', !!off);
+      musicBtns[i].disabled=!!disabled;
+    }
+  }
+  function musicStartedNow(){ musicOn=true; setMusicBtns('Sound: on — tap to turn off', false, false); updateUI(); }
+  function startMusicBox(){
+    if(!musicBox || musicOn || !wantMusic || musicDone) return;
+    /* Never under the prayer: if it is playing, the box waits — the
+       prayer's pause/end handlers start it once the lane is clear. */
+    if(prayerPlaying()) return;
+    musicFading=false;
+    if(musicFadeInt){ clearInterval(musicFadeInt); musicFadeInt=null; }
+    try{ musicBox.volume=MUSIC_VOL; }catch(e){}
+    try{
+      var p=musicBox.play();
+      if(p && p.then){ p.then(musicStartedNow).catch(function(){}); }
+      else { musicStartedNow(); }
+    }catch(e){}
+    updateUI();
+  }
+  function resumeMusicBox(){
+    if(musicStarted && wantMusic && !musicDone && !musicOn) startMusicBox();
+  }
+  function finishMusicBox(){
+    /* the two plays are done (or the fade ran out): stop for good,
+       restore full volume, and rest the buttons — they can no longer
+       restart the box */
+    if(musicFadeInt){ clearInterval(musicFadeInt); musicFadeInt=null; }
+    if(!musicBox) return;
+    try{ musicBox.pause(); musicBox.currentTime=0; musicBox.volume=MUSIC_VOL; }catch(e){}
+    musicOn=false; wantMusic=false; musicFading=false; musicDone=true;
+    setMusicBtns('Music box — finished', true, true);
+    updateUI();
+  }
+  function fadeOutMusicBox(){
+    if(musicFading || !musicBox) return;
+    musicFading=true;
+    var stepMs=150, steps=Math.max(1, Math.round(MUSIC_FADE_S*1000/stepMs));
+    var stepDown=MUSIC_VOL/steps, n=0;
+    musicFadeInt=setInterval(function(){
+      n++;
+      try{ musicBox.volume=Math.max(0, MUSIC_VOL - stepDown*n); }catch(e){}
+      if(n>=steps){ finishMusicBox(); }
+    }, stepMs);
+  }
+  function pauseMusicBox(){
+    if(musicFadeInt){ clearInterval(musicFadeInt); musicFadeInt=null; }
+    try{ if(musicBox) musicBox.pause(); }catch(e){}
+    if(musicBox){ try{ musicBox.volume=MUSIC_VOL; }catch(e){} }
+    musicOn=false; musicFading=false; /* the completed-plays total stands — pausing never resets the count */
+    updateUI();
+  }
+  /* probe hook: lets a live check read the box's cycle state */
+  window.__mojibaMusicBoxState=function(){
+    return {
+      playsAllowed: MUSIC_PLAYS,
+      cyclesCompleted: musicCycles,
+      playing: musicOn,
+      done: musicDone,
+      paused: musicBox ? musicBox.paused : null,
+      currentTime: musicBox ? musicBox.currentTime : null,
+      duration: musicBox ? musicBox.duration : null
+    };
+  };
+  if(musicBox){
+    /* near the end of the second play, begin the fade */
+    musicBox.addEventListener('timeupdate', function(){
+      if(!musicOn || musicFading) return;
+      if(musicCycles >= MUSIC_PLAYS-1 && musicBox.duration &&
+         musicBox.duration - musicBox.currentTime <= MUSIC_FADE_S + 0.3){
+        fadeOutMusicBox();
+      }
+    });
+    /* one full play done: start the next, until both are through */
+    musicBox.addEventListener('ended', function(){
+      if(!wantMusic){ finishMusicBox(); return; }
+      musicCycles++;
+      if(musicCycles < MUSIC_PLAYS){
+        try{ musicBox.currentTime=0; }catch(e){}
+        var p=musicBox.play();
+        if(p && p.catch) p.catch(function(){ musicOn=false; });
+      } else {
+        finishMusicBox();
+      }
+    });
+  }
+  for(var mb=0; mb<musicBtns.length; mb++){
+    musicBtns[mb].addEventListener('click', function(){
+      if(musicDone) return; /* both plays are through — a tap never restarts the box */
+      if(wantMusic){
+        wantMusic=false;
+        pauseMusicBox();
+        setMusicBtns('Sound: off — tap to turn on', true, false);
+      } else {
+        wantMusic=true;
+        setMusicBtns('Sound: on — tap to turn off', false, false);
+        /* Bringing it back only resumes a box the enter tap already
+           started — before that tap the button just arms the setting. */
+        if(musicStarted) startMusicBox();
+      }
+      updateUI();
+    });
+  }
+
+  /* ---------- Slow auto-scroll: drift down, rest at the bottom, float back, drift again ---------- */
+  var SPEED=26; /* pixels per second */
+  var scrolling=false, userHold=false, rafId=null, lastTs=null, lastSetY=0, bottomTimer=null, returning=false, resumeTimer=null;
+  function maxY(){ return Math.max(0, document.documentElement.scrollHeight - window.innerHeight); }
+  function loop(ts){
+    if(!scrolling) return;
+    if(lastTs==null) lastTs=ts;
+    var dt=Math.min(0.05,(ts-lastTs)/1000); lastTs=ts;
+    var y=window.scrollY + SPEED*dt, m=maxY();
+    if(y >= m-1){
+      window.scrollTo(0,m); lastSetY=m;
+      stopLoop();
+      bottomTimer=setTimeout(returnToTop, 1800);
+    } else {
+      window.scrollTo(0,y); lastSetY=window.scrollY;
+      rafId=requestAnimationFrame(loop);
+    }
+    updateUI();
+  }
+  function startLoop(){
+    if(!entered || scrolling || userHold || returning) return;
+    if(window.scrollY >= maxY()-2) return;
+    scrolling=true; lastTs=null;
+    rafId=requestAnimationFrame(loop);
+    updateUI();
+  }
+  function stopLoop(){ scrolling=false; if(rafId) cancelAnimationFrame(rafId); rafId=null; }
+  function holdScroll(){
+    if(!entered) return;
+    userHold=true;
+    if(bottomTimer){ clearTimeout(bottomTimer); bottomTimer=null; }
+    stopLoop();
+    /* Interrupted is not forever: after a quiet minute, the drift resumes
+       on its own. Every fresh touch restarts that minute. */
+    if(resumeTimer){ clearTimeout(resumeTimer); }
+    resumeTimer=setTimeout(resumeScroll, 60000);
+    updateUI();
+  }
+  function resumeScroll(){
+    resumeTimer=null;
+    if(!entered) return;
+    /* Never drag the page away while one of her films is playing,
+       and never scroll a page nobody is looking at — check again shortly. */
+    var vids=document.querySelectorAll('video');
+    for(var i=0;i<vids.length;i++){
+      if(!vids[i].paused && !vids[i].ended){ resumeTimer=setTimeout(resumeScroll, 15000); return; }
+    }
+    if(document.hidden){ resumeTimer=setTimeout(resumeScroll, 15000); return; }
+    userHold=false;
+    if(window.scrollY >= maxY()-2){ returnToTop(); }
+    else { startLoop(); }
+    updateUI();
+  }
+  function returnToTop(){
+    if(userHold) return;
+    returning=true;
+    window.scrollTo({top:0, behavior: reduced ? 'auto' : 'smooth'});
+    /* Rest a second or two at the top before drifting down again —
+       the same pause the bottom gets, and vice versa. */
+    var waited=0;
+    var iv=setInterval(function(){
+      waited+=200;
+      if(window.scrollY<=1 || waited>6000){
+        clearInterval(iv);
+        setTimeout(function(){ returning=false; lastSetY=0; if(!userHold) startLoop(); }, reduced ? 150 : 1800);
+      }
+    },200);
+  }
+  window.addEventListener('scroll', function(){
+    if(scrolling && Math.abs(window.scrollY - lastSetY) > 4) holdScroll();
+    updateSpy();
+  }, {passive:true});
+  window.addEventListener('keydown', function(e){
+    if(['ArrowDown','ArrowUp','PageDown','PageUp',' ','Home','End'].indexOf(e.key)>=0) holdScroll();
+  });
+  ['touchstart','wheel'].forEach(function(ev){ window.addEventListener(ev, function(){ if(scrolling) holdScroll(); }, {passive:true}); });
+  document.addEventListener('visibilitychange', function(){
+    if(document.hidden){ stopLoop(); }
+    else if(entered && !userHold){ startLoop(); }
+  });
+
+  /* ---------- Nav: green highlight follows the section on screen ---------- */
+  var navLinks=document.querySelectorAll('nav a[href^="#"]');
+  var spySections=[];
+  for(var s=0;s<navLinks.length;s++){
+    var sid=navLinks[s].getAttribute('href');
+    var sec=document.querySelector(sid);
+    if(sec) spySections.push({id:sid, el:sec, link:navLinks[s]});
+  }
+  var currentPill=null;
+  function setActivePill(id){
+    if(currentPill===id) return;
+    currentPill=id;
+    for(var i=0;i<spySections.length;i++){
+      var on=spySections[i].id===id;
+      spySections[i].link.classList.toggle('active', on);
+      if(on) spySections[i].link.setAttribute('aria-current','true');
+      else spySections[i].link.removeAttribute('aria-current');
+    }
+  }
+  /* ---------- Exact-head menu scroll (the Luna Splash system) ----------
+     A menu tap must land the head of its section — the section's h2 —
+     exactly flush under the sticky menu: not above it, not hidden
+     under it, not past it. The menu is sticky and wraps to different
+     heights at different widths, so its height is measured live on
+     every tap, the page scrolls to (head top − menu height), and once
+     the ride settles a correction pass re-measures and nudges any
+     remaining hair of error out with an instant jump. */
+  var navEl=document.querySelector('nav');
+  function navH(){ return navEl ? navEl.getBoundingClientRect().height : 0; }
+  function headOf(target){ return target.querySelector('h2') || target; }
+  function headY(target){
+    var head=headOf(target);
+    var y=head.getBoundingClientRect().top + window.scrollY - navH();
+    return Math.max(0, Math.min(y, maxY()));
+  }
+  function syncScrollMargins(){
+    var m=navH()+'px';
+    for(var i=0;i<spySections.length;i++){
+      spySections[i].el.style.scrollMarginTop=m;
+      headOf(spySections[i].el).style.scrollMarginTop=m;
+    }
+  }
+  var landTimer=null;
+  function scrollToHead(target){
+    if(landTimer){ clearInterval(landTimer); landTimer=null; }
+    window.scrollTo({top:headY(target), behavior: reduced ? 'auto' : 'smooth'});
+    if(reduced) return;
+    /* Settle check: watch until the smooth ride stops moving, then
+       correct whatever error is left so the landing is exact. */
+    var head=headOf(target), lastY=-1, stable=0, waited=0;
+    landTimer=setInterval(function(){
+      waited+=90;
+      var y=window.scrollY;
+      if(Math.abs(y-lastY)<=0.5){ stable++; } else { stable=0; }
+      lastY=y;
+      if(stable>=2 || waited>4000){
+        clearInterval(landTimer); landTimer=null;
+        var delta=head.getBoundingClientRect().top - navH();
+        /* At the very bottom of the page a short final section cannot
+           rise any further — that clamped landing is the exact one. */
+        if(Math.abs(delta)>1 && window.scrollY < maxY()-1){
+          window.scrollTo(0, window.scrollY + delta);
+        }
+        updateSpy();
+      }
+    }, 90);
+  }
+
+  function updateSpy(){
+    if(!spySections.length) return;
+    var probe=window.scrollY + navH() + 2;
+    var activeId=null;
+    for(var i=0;i<spySections.length;i++){
+      if(spySections[i].el.offsetTop <= probe) activeId=spySections[i].id;
+      else break;
+    }
+    if(window.scrollY >= maxY()-4) activeId=spySections[spySections.length-1].id;
+    if(!activeId) activeId=spySections[0].id;
+    setActivePill(activeId);
+  }
+  /* Every menu tap — the sticky nav pills and the welcome room chips —
+     rides the same exact-head scroll. */
+  var menuLinks=document.querySelectorAll('nav a[href^="#"], .roomchips a[href^="#"]');
+  for(var n=0;n<menuLinks.length;n++){
+    menuLinks[n].addEventListener('click', function(ev){
+      var id=this.getAttribute('href');
+      var target=document.querySelector(id);
+      if(!target) return;
+      ev.preventDefault();
+      holdScroll();
+      setActivePill(id);
+      try{ history.pushState(null,'',id); }catch(e){}
+      scrollToHead(target);
+    });
+  }
+  window.addEventListener('resize', function(){ syncScrollMargins(); updateSpy(); });
+  syncScrollMargins();
+  if(spySections.length) setActivePill(spySections[0].id);
+  updateSpy();
+
+  /* ---------- Films: hold the drift and hush the music box while one plays ---------- */
+  var vids=document.querySelectorAll('video');
+  for(var v=0;v<vids.length;v++){
+    vids[v].addEventListener('play', function(){ holdScroll(); if(musicOn){ videoHold=true; pauseMusicBox(); } });
+    vids[v].addEventListener('pause', function(){ if(videoHold){ videoHold=false; resumeMusicBox(); } });
+    vids[v].addEventListener('ended', function(){ if(videoHold){ videoHold=false; resumeMusicBox(); } });
+  }
+
+  /* ---------- The prayer: second page — plays once from the very start, then opens the lobby ----------
+     The pattern from Maggi's site C, watched playing clean: the prayer
+     plays from 0 — no seek, no early start — as a muted autoplay, and
+     the visitor taps to hear it. It plays once through (not a loop),
+     and the lobby opens only when the prayer ends. */
+  var prayerVideo=document.getElementById('prayerVideo');
+  var prayerPanel=document.getElementById('prayerPanel');
+  var prayerStarted=false, prayerDone=false;
+  function prayerPlaying(){ return !!(prayerVideo && !prayerVideo.paused && !prayerVideo.ended); }
+  function goLobby(){
+    prayerDone=true;
+    var lobby=document.getElementById('lobby');
+    userHold=false;
+    if(resumeTimer){ clearTimeout(resumeTimer); resumeTimer=null; }
+    if(bottomTimer){ clearTimeout(bottomTimer); bottomTimer=null; }
+    if(lobby){
+      var y=lobby.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({top:y, behavior: reduced ? 'auto' : 'smooth'});
+    }
+    /* Once the page settles in the lobby, the rooms drift on their own. */
+    setTimeout(function(){ if(!userHold && !prayerPlaying()) startLoop(); updateUI(); }, reduced ? 200 : 1400);
+  }
+  function tryPrayerAutoplay(){
+    if(!prayerVideo || prayerStarted || prayerDone || reduced) return;
+    if(prayerPlaying()){ prayerStarted=true; return; }
+    /* Muted autoplay from 0: browsers allow a muted play without a tap,
+       and the first tap anywhere gives the prayer its voice back. */
+    try{ prayerVideo.muted=true; prayerVideo.defaultMuted=true; }catch(e){}
+    var p=null;
+    try{ p=prayerVideo.play(); }catch(e){}
+    if(p && p.catch){
+      p.then(function(){
+        prayerStarted=true;
+        if(musicOn){ videoHold=true; pauseMusicBox(); }
+      }).catch(function(){
+        /* Even muted autoplay was refused: leave the prayer paused at
+           0 with its controls ready — a tap on the player plays it. */
+        prayerStarted=false;
+      });
+    } else {
+      prayerStarted=true;
+    }
+  }
+  /* Tap-to-hear: a tap while the prayer is playing unmutes it. */
+  function hearPrayer(){
+    if(prayerVideo && prayerPlaying()){
+      try{ prayerVideo.muted=false; }catch(e){}
+    }
+  }
+  if(prayerVideo){
+    /* Not a loop: it plays once through from 0 and the ended handler
+       below carries the page into the lobby, as before. */
+    try{ prayerVideo.loop=false; prayerVideo.muted=true; prayerVideo.defaultMuted=true; }catch(e){}
+    prayerVideo.addEventListener('playing', function(){
+      prayerStarted=true;
+      if(musicOn){ videoHold=true; pauseMusicBox(); }
+    });
+    prayerVideo.addEventListener('play', function(){
+      prayerStarted=true;
+      if(musicOn){ videoHold=true; pauseMusicBox(); }
+    });
+    /* The prayer has ended or been paused: if the enter tap already
+       started the box and it was only waiting out the prayer, it may
+       begin (or resume) now — never while the prayer is sounding. */
+    prayerVideo.addEventListener('pause', function(){ resumeMusicBox(); });
+    prayerVideo.addEventListener('ended', function(){
+      resumeMusicBox();
+      if(prayerDone) return;
+      /* A menu tap (or any touch) means the visitor has chosen where to
+         be — the prayer's end must not drag the page away from the head
+         they just landed on. Only an untouched visit flows to the lobby. */
+      if(userHold){ prayerDone=true; return; }
+      goLobby();
+    });
+    prayerVideo.addEventListener('error', function(){ if(!prayerDone){ prayerDone=true; if(!userHold) startLoop(); } });
+    /* The music box stays paused for the whole time the prayer is
+       playing, not only at its play event: keep checking while it plays. */
+    setInterval(function(){
+      if(prayerPlaying() && musicOn){ videoHold=true; pauseMusicBox(); }
+    }, 500);
+  }
+  if(prayerPanel && 'IntersectionObserver' in window && !reduced){
+    var pio=new IntersectionObserver(function(entries){
+      for(var i=0;i<entries.length;i++){
+        if(entries[i].isIntersecting){ tryPrayerAutoplay(); pio.disconnect(); }
+      }
+    }, {threshold:0.4});
+    pio.observe(prayerPanel);
+  }
+
+  /* ---------- Scorpio candles: tap to light, take the teaching ---------- */
+  var candleFact=document.getElementById('candleFact');
+  var candles=document.querySelectorAll('.candle');
+  for(var c=0;c<candles.length;c++){
+    candles[c].addEventListener('click', function(){
+      this.classList.add('lit');
+      var small=this.querySelector('small'); if(small) small.textContent='Lit';
+      if(candleFact) candleFact.textContent=this.getAttribute('data-fact')||'';
+    });
+  }
+
+  /* ---------- The Sound buttons are the on-page control: updateUI stays a no-op ---------- */
+  function updateUI(){}
+
+  /* ---------- Enter: the music box starts in the tap, drift into the rooms ---------- */
+  document.getElementById('enterBtn').addEventListener('click', function(){
+    /* The music box starts right here in the enter tap itself — no
+       delayed timer, so a strict phone does not refuse it, and never
+       before a tap. But the prayer has its quiet lane: if it is
+       playing, this tap is tap-to-hear — it gives the prayer its
+       voice and the box waits, starting when the prayer ends or is
+       paused. */
+    musicStarted=true;
+    if(prayerPlaying()){
+      hearPrayer();
+      if(musicOn) pauseMusicBox();
+    } else if(wantMusic){
+      startMusicBox();
+    }
+    userHold=false;
+    if(resumeTimer){ clearTimeout(resumeTimer); resumeTimer=null; }
+    if(bottomTimer){ clearTimeout(bottomTimer); bottomTimer=null; }
+    if(window.scrollY >= maxY()-2){ window.scrollTo(0,0); lastSetY=0; }
+    startLoop();
+    updateUI();
+  });
+
+  /* A tap anywhere else never starts the box — it begins only in the
+     enter tap above. While the prayer is playing, a tap is tap-to-hear:
+     it unmutes the prayer, and it must never start the box underneath
+     it. Taps on the Sound buttons are the buttons' own business. */
+  document.addEventListener('pointerdown', function(e){
+    if(e.target && e.target.id==='enterBtn') return;
+    if(e.target && e.target.classList && e.target.classList.contains('musicBtn')) return;
+    if(prayerPlaying()){
+      hearPrayer();
+      if(musicOn) pauseMusicBox();
+      return;
+    }
+  });
+
+  /* ---------- Opening flow: welcome first, then the prayer, then the lobby drifts ---------- */
+  updateUI();
+  if(!reduced){
+    if(prayerPanel){
+      /* Rest on the welcome a moment, then glide down to the prayer —
+         the second page. It plays from there (see above), and when it
+         ends, goLobby() carries the page into the rooms and the drift. */
+      setTimeout(function(){
+        if(userHold || prayerDone) return;
+        var y=prayerPanel.getBoundingClientRect().top + window.scrollY - 10;
+        window.scrollTo({top:y, behavior:'smooth'});
+        /* If the prayer never starts at all, don't strand the visitor:
+           begin the drift anyway after a while. */
+        setTimeout(function(){ if(!prayerDone && !prayerStarted && !userHold) startLoop(); }, 20000);
+      }, 3500);
+    } else {
+      setTimeout(function(){ if(!userHold) startLoop(); updateUI(); }, 1800);
+    }
+  }
+})();
+</script>
+
+</body>
+</html>
